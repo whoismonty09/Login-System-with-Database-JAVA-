@@ -1,4 +1,4 @@
-# 🔐 Day 33 – Login System with Database (Java JDBC)
+# 🔐Login System with Database (Java JDBC)
 
 A Java-based Login System that authenticates users using a MySQL database.  
 This project demonstrates secure authentication and basic JDBC operations such as connecting to a database, validating user credentials, and handling login success or failure.
